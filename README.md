@@ -1,5 +1,5 @@
 
-# ADM12_Data_Science_Lab_Experiments
+# ADM12_Foundations_of_Data_Science_Using_R_Lab_Experiments
 
 **M.Tech Artificial Intelligence & Data Science – SIMATS (Foundation of Data Science using R)**
 
