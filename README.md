@@ -35,10 +35,10 @@ Practical implementations of Data Science experiments using R programming and RS
 
 ## Unit V (Lab 5)
 
-- Experiment 17: Graphical Analysis with plot() and Graphics Parameters
-- Experiment 18: Displaying Multivariate Data with Matrix Plots
-- Experiment 19: Reproducible Reports and Effective Presentation Graphics
-- Experiment 20: Case Study: Bike-Sharing Demand from Data to Interactive Dashboard
+- Experiment 17: Basic Data Visualization Using R
+- Experiment 18: Multivariate Data Visualization Using Matrix Plots
+- Experiment 19: Multiple Graphs and Reproducible Reporting in R
+- Experiment 20: Case Study: Exploratory Data Analysis and Visualization
 
 ## Requirements
 
@@ -60,9 +60,8 @@ Practical implementations of Data Science experiments using R programming and RS
 **Data Visualisation**
 - `ggplot2`, `patchwork`, `knitr`
 
-**Hadoop and Interactive Applications**
+**Hadoop Applications**
 - Hadoop Streaming (Experiments 13–16)
-- `shiny` (Experiment 20)
 
 ## Usage
 
